@@ -1,0 +1,8 @@
+**/node_modules
+**/dist
+**/.env
+.git
+backend/data
+backend/data.lock
+backend/test
+*.md
